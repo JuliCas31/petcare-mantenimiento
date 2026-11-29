@@ -1,0 +1,18 @@
+# Archivos que Git no debe subir al repositorio
+
+# Notas personales y borradores
+notas-locales.txt
+borradores/
+
+# Archivos del sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Configuración de editores
+.vscode/
+.idea/
+
+# Registros y dependencias
+*.log
+node_modules/
